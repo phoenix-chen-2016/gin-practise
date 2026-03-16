@@ -1,0 +1,6 @@
+{
+  "go.testExplorer.enable": true,
+  "go.testFlags": ["-v"],
+  "go.coverOnSave": false,
+  "go.lintOnSave": "package"
+}

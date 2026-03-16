@@ -1,0 +1,14 @@
+version: "2"
+packages:
+  gin-practise/internal/repository:
+    interfaces:
+      TaskRepository:
+        config:
+          dir: internal/mocks
+          outpkg: mocks
+  gin-practise/internal/service:
+    interfaces:
+      TaskService:
+        config:
+          dir: internal/mocks
+          outpkg: mocks

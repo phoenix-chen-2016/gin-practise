@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.go text eol=lf
+*.{json,yaml,yml,toml,md} text eol=lf
+*.bat text eol=crlf
